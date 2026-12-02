@@ -9,7 +9,7 @@ Este repositorio reúne mis prácticas y proyectos, documentando el proceso de a
 ## Formación
 
 - **Testing QA de Software** — Instituto Web (finalizado).
-- **Tester QA** — Talento Tech (en curso).
+- **Testing QA** — Talento Tech, Ministerio de Educación de la Ciudad de Buenos Aires (80 horas). [Ver certificado](Certificado_Testing_QA_sin_DNI.pdf)
 
 ## Conocimientos y herramientas
 
